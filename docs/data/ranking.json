@@ -1,11 +1,11 @@
 {
-  "updated": "2026/12/16 16:20:27",
+  "updated": "2026/12/17 7:31:50",
   "ranking": [
     {
       "name": "篠塚康介@ベーシックインカムプロジェクト",
       "supporters": 839,
       "weeklyPosts": 0,
-      "lastPost": "2026-06-15",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/sinosukedesu",
       "xId": "@sinosukedesu",
       "xFollowers": 0,
@@ -17,8 +17,8 @@
     {
       "name": "お米トークン",
       "supporters": 746,
-      "weeklyPosts": 3,
-      "lastPost": "2026-12-16",
+      "weeklyPosts": 0,
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/okometoken",
       "xId": "@katsuramukiokan",
       "xFollowers": 0,
@@ -31,7 +31,7 @@
       "name": "Nest",
       "supporters": 721,
       "weeklyPosts": 0,
-      "lastPost": "2026-12-04",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/purchaseunit_tracking-nest_advance_a",
       "xId": "@cat_man0311",
       "xFollowers": 0,
@@ -44,7 +44,7 @@
       "name": "Web3キッチンカープロジェクト",
       "supporters": 675,
       "weeklyPosts": 0,
-      "lastPost": "2026-06-14",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/cryptoninjakitchencar",
       "xId": "@ryos50161232",
       "xFollowers": 0,
@@ -56,8 +56,8 @@
     {
       "name": "サトルトークン",
       "supporters": 322,
-      "weeklyPosts": 2,
-      "lastPost": "2026-12-15",
+      "weeklyPosts": 0,
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/cryptoninjachildren_meme_satoru",
       "xId": "@ninjachildren",
       "xFollowers": 0,
@@ -83,7 +83,7 @@
       "name": "お好み焼きB",
       "supporters": 195,
       "weeklyPosts": 0,
-      "lastPost": "2025-11-20",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/okonomiyakib",
       "xId": "@raifu_0405",
       "xFollowers": 0,
@@ -109,7 +109,7 @@
       "name": "あけじまD",
       "supporters": 184,
       "weeklyPosts": 0,
-      "lastPost": "2026-02-27",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/akezima_d",
       "xId": "@akezima_d",
       "xFollowers": 0,
@@ -122,7 +122,7 @@
       "name": "映画制作/大河内奏至",
       "supporters": 111,
       "weeklyPosts": 0,
-      "lastPost": "2026-04-15",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/s_o",
       "xId": "@soushi1029",
       "xFollowers": 0,
@@ -135,7 +135,7 @@
       "name": "ジョイントーレ先生",
       "supporters": 108,
       "weeklyPosts": 0,
-      "lastPost": "2026-03-25",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/jointre",
       "xId": "@jointre_sensei",
       "xFollowers": 0,
@@ -147,8 +147,8 @@
     {
       "name": "春日部、本庄、深谷、北本ダンススクール",
       "supporters": 101,
-      "weeklyPosts": 2,
-      "lastPost": "2026-12-13",
+      "weeklyPosts": 0,
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/danceschool2525",
       "xId": "@danceschool2525",
       "xFollowers": 0,
@@ -187,7 +187,7 @@
       "name": "ぬりえ",
       "supporters": 51,
       "weeklyPosts": 0,
-      "lastPost": "2025-11-29",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/kazumaono",
       "xId": "@kazumaono_",
       "xFollowers": 0,
@@ -200,7 +200,7 @@
       "name": "夢結び工房",
       "supporters": 46,
       "weeklyPosts": 0,
-      "lastPost": "2025-11-13",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/YumeMusubiKobo",
       "xId": "@yumemusubi_kobo",
       "xFollowers": 0,
@@ -239,7 +239,7 @@
       "name": "BeAR DAO",
       "supporters": 44,
       "weeklyPosts": 0,
-      "lastPost": "2026-01-06",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/BeAR_DAO_esports",
       "xId": "@bear_metalab_es",
       "xFollowers": 0,
@@ -252,7 +252,7 @@
       "name": "The collective",
       "supporters": 40,
       "weeklyPosts": 0,
-      "lastPost": "2026-04-02",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/gb7e0b11574424b818718585bd5c845e8",
       "xId": "@1000morikasu",
       "xFollowers": 0,
@@ -291,7 +291,7 @@
       "name": "SEKITOBA",
       "supporters": 22,
       "weeklyPosts": 0,
-      "lastPost": "2026-04-28",
+      "lastPost": null,
       "financieUrl": "https://financie.jp/users/zffe81c977875426388a7f70a55c7c119",
       "xId": "　",
       "xFollowers": 0,
@@ -1682,6 +1682,10 @@
       {
         "date": "2026-12-16",
         "supporters": 30
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 30
       }
     ],
     "TRONファンクラブ": [
@@ -3011,6 +3015,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 44
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 44
       }
     ],
@@ -4342,6 +4350,10 @@
       {
         "date": "2026-12-16",
         "supporters": 44
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 44
       }
     ],
     "HIP HUB": [
@@ -5671,6 +5683,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 26
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 26
       }
     ],
@@ -7002,6 +7018,10 @@
       {
         "date": "2026-12-16",
         "supporters": 189
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 189
       }
     ],
     "Ryo": [
@@ -8331,6 +8351,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 75
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 75
       }
     ],
@@ -9662,6 +9686,10 @@
       {
         "date": "2026-12-16",
         "supporters": 266
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 266
       }
     ],
     "CROW Maker": [
@@ -10991,6 +11019,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 96
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 96
       }
     ],
@@ -12322,6 +12354,10 @@
       {
         "date": "2026-12-16",
         "supporters": 40
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 40
       }
     ],
     "ジョイントーレ先生": [
@@ -13651,6 +13687,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 108
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 108
       }
     ],
@@ -14982,6 +15022,10 @@
       {
         "date": "2026-12-16",
         "supporters": 111
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 111
       }
     ],
     "お好み焼きB": [
@@ -16311,6 +16355,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 195
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 195
       }
     ],
@@ -17642,6 +17690,10 @@
       {
         "date": "2026-12-16",
         "supporters": 46
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 46
       }
     ],
     "あけじまD": [
@@ -18971,6 +19023,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 184
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 184
       }
     ],
@@ -20302,6 +20358,10 @@
       {
         "date": "2026-12-16",
         "supporters": 51
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 51
       }
     ],
     "音夢パンダ": [
@@ -21631,6 +21691,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 0
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 0
       }
     ],
@@ -22962,6 +23026,10 @@
       {
         "date": "2026-12-16",
         "supporters": 44
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 44
       }
     ],
     "お米トークン": [
@@ -24291,6 +24359,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 746
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 746
       }
     ],
@@ -25622,6 +25694,10 @@
       {
         "date": "2026-12-16",
         "supporters": 9
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 9
       }
     ],
     "おきおぢ": [
@@ -26951,6 +27027,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 21
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 21
       }
     ],
@@ -28282,6 +28362,10 @@
       {
         "date": "2026-12-16",
         "supporters": 721
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 721
       }
     ],
     "春日部、本庄、深谷、北本ダンススクール": [
@@ -29611,6 +29695,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 101
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 101
       }
     ],
@@ -30942,6 +31030,10 @@
       {
         "date": "2026-12-16",
         "supporters": 675
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 675
       }
     ],
     "サトルトークン": [
@@ -32271,6 +32363,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 322
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 322
       }
     ],
@@ -33602,6 +33698,10 @@
       {
         "date": "2026-12-16",
         "supporters": 839
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 839
       }
     ],
     "ART WITH ME": [
@@ -34916,6 +35016,10 @@
       {
         "date": "2026-12-16",
         "supporters": 18
+      },
+      {
+        "date": "2026-12-17",
+        "supporters": 18
       }
     ],
     "SEKITOBA": [
@@ -36229,6 +36333,10 @@
       },
       {
         "date": "2026-12-16",
+        "supporters": 22
+      },
+      {
+        "date": "2026-12-17",
         "supporters": 22
       }
     ]
@@ -38145,6 +38253,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -40078,6 +40192,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 1074,
         "posts": 9299,
@@ -41995,6 +42115,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -43934,6 +44060,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 144,
         "posts": 386,
@@ -45857,6 +45989,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -47790,6 +47928,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 2336,
         "posts": 7606,
@@ -49713,6 +49857,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -51646,6 +51796,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 465,
         "posts": 738,
@@ -53569,6 +53725,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -55502,6 +55664,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 195,
         "posts": 476,
@@ -57425,6 +57593,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -59358,6 +59532,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 1226,
         "posts": 9019,
@@ -61281,6 +61461,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -63214,6 +63400,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 6315,
         "posts": 23476,
@@ -65137,6 +65329,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -67070,6 +67268,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 760,
         "posts": 13893,
@@ -68993,6 +69197,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -70926,6 +71136,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 1420,
         "posts": 2087,
@@ -72849,6 +73065,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -74782,6 +75004,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 4167,
         "posts": 8607,
@@ -76705,6 +76933,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -78638,6 +78872,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 36,
         "posts": 60,
@@ -80561,6 +80801,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
@@ -82494,6 +82740,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 1334,
         "posts": 1751,
@@ -84422,6 +84674,12 @@
         "updatedAt": "2026-12-05"
       },
       {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
         "date": "2026-02-02",
         "followers": 15667,
         "posts": 17736,
@@ -86342,6 +86600,12 @@
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
       }
     ],
     "SEKITOBA": [
@@ -88255,6 +88519,12 @@
       },
       {
         "date": "2026-12-16",
+        "followers": 0,
+        "posts": 0,
+        "updatedAt": "2026-12-05"
+      },
+      {
+        "date": "2026-12-17",
         "followers": 0,
         "posts": 0,
         "updatedAt": "2026-12-05"
